@@ -34,3 +34,5 @@ Each package contains multiple images and opens in a modern popup view when clic
 
 1. Install **XAMPP**
 2. Start **Apache** and **MySQL**
+
+<img width="1918" height="946" alt="image" src="https://github.com/user-attachments/assets/1af00de8-9973-41a9-b69e-05e0806d5539" />
